@@ -14,7 +14,7 @@ export async function fetchExchangePrices(symbols: string[]): Promise<Record<str
   return data;
 }
 
-export function normalizeSymbol(symbol: string): string {
+export async function normalizeSymbol(symbol: string): Promise<string> {
   // Simple normalization: replace dashes with empty
   return symbol.replace(/-/g, "").toUpperCase();
 }
