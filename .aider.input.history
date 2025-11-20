@@ -1,0 +1,46 @@
+
+# 2025-11-20 19:00:12.682304
++Code the following app
++```
++Idea: A mini app that highlights simple arbitrage opportunities between a few major exchanges.
++User goal: Quickly see where the same coin is cheaper or more expensive.
++Core features (MVP):
++
++* Connect to 2–4 exchanges (e.g., Binance, Bybit, OKX, Coinbase).
++* Show live prices for selected pairs across exchanges.
++* Calculate spread percentage between best bid/ask.
++* Highlight spreads above a user-defined threshold.
++
++Development plan:
++
++1. Integrate public price/order book APIs from several exchanges.
++2. Normalize symbols (BTCUSDT vs. BTC-USD, etc.).
++3. Build a table UI with exchanges as columns and coins as rows.
++4. Add real-time refresh (polling or WebSockets).
++5. Add filters: minimum spread, specific pairs, specific exchanges.
++```
++
++Generate an app logo and update the app metadata title and description.
+
+# 2025-11-20 19:00:12.683090
++Code the following app
++```
++Idea: A mini app that highlights simple arbitrage opportunities between a few major exchanges.
++User goal: Quickly see where the same coin is cheaper or more expensive.
++Core features (MVP):
++
++* Connect to 2–4 exchanges (e.g., Binance, Bybit, OKX, Coinbase).
++* Show live prices for selected pairs across exchanges.
++* Calculate spread percentage between best bid/ask.
++* Highlight spreads above a user-defined threshold.
++
++Development plan:
++
++1. Integrate public price/order book APIs from several exchanges.
++2. Normalize symbols (BTCUSDT vs. BTC-USD, etc.).
++3. Build a table UI with exchanges as columns and coins as rows.
++4. Add real-time refresh (polling or WebSockets).
++5. Add filters: minimum spread, specific pairs, specific exchanges.
++```
++
++Generate an app logo and update the app metadata title and description.
